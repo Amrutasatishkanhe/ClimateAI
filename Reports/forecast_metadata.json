@@ -1,0 +1,21 @@
+{
+  "project": "ClimateAI",
+  "dataset_file": "surface-air-temperature-monthly-mean.csv",
+  "dataset_start": "1982-01-01",
+  "dataset_end": "2020-06-01",
+  "observations": 462,
+  "forecast_steps": 12,
+  "sarima_order": [
+    2,
+    0,
+    1
+  ],
+  "sarima_seasonal_order": [
+    1,
+    0,
+    1,
+    12
+  ],
+  "forecast_start": "2020-07-01",
+  "forecast_end": "2021-06-01"
+}

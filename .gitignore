@@ -1,0 +1,13 @@
+venv/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+dist/
+build/
+.DS_Store
+ClimateAI_Submission.zip
